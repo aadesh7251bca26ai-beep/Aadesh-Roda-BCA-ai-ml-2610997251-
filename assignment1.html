@@ -1,179 +1,378 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me - Aadesh Roda</title>
+    <title>My First Web Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #eaf2ff, #f8fbff, #e0f2fe);
+            color: #243247;
+            padding: 35px 15px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 12px 35px rgba(24, 49, 91, 0.15);
+        }
+
+        .top-bar {
+            display: flex;
+            gap: 8px;
+            padding: 18px 25px 0;
+        }
+
+        .top-bar span {
+            height: 7px;
+            flex: 1;
+            border-radius: 10px;
+        }
+
+        .top-bar span:nth-child(1) {
+            background: #1c3768;
+        }
+
+        .top-bar span:nth-child(2) {
+            background: #4296bd;
+        }
+
+        .top-bar span:nth-child(3) {
+            background: #a0a8b0;
+        }
+
+        header {
+            background: linear-gradient(120deg, #1c3768, #28558a);
+            color: white;
+            padding: 35px 30px;
+            margin: 8px 25px 0;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            font-size: 34px;
+            line-height: 1.3;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: #dbeafe;
+            margin-top: 8px;
+            font-size: 16px;
+        }
+
+        main {
+            padding: 30px;
+        }
+
+        section {
+            background: #f8fbff;
+            border: 1px solid #e0e8f2;
+            border-left: 5px solid #4296bd;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 22px;
+        }
+
+        h2 {
+            color: #1c3768;
+            margin-bottom: 12px;
+            font-size: 23px;
+        }
+
+        h3 {
+            color: #28558a;
+            margin: 15px 0 8px;
+        }
+
+        .objective {
+            font-size: 17px;
+        }
+
+        .profile {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .profile div {
+            background: white;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border: 1px solid #dce7f3;
+        }
+
+        .profile strong {
+            color: #1c3768;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1c3768;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin: 4px;
+            font-weight: bold;
+        }
+
+        .formula {
+            background: #eaf3ff;
+            border-radius: 10px;
+            padding: 16px;
+            margin-top: 12px;
+            text-align: center;
+            font-size: 20px;
+            color: #173766;
+            font-weight: bold;
+        }
+
+        .note {
+            background: #fff7df;
+            border-left: 4px solid #e8ad35;
+            padding: 12px 16px;
+            border-radius: 5px;
+            margin-top: 12px;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #1c3768, #4296bd, transparent);
+            margin: 18px 0;
+        }
+
+        footer {
+            background: #1c3768;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            color: #dbeafe;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            header {
+                margin: 8px 12px 0;
+                padding: 25px 18px;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            main {
+                padding: 18px;
+            }
+
+            section {
+                padding: 16px;
+            }
+
+            .formula {
+                font-size: 17px;
+            }
+        }
+    </style>
 </head>
 
-<body bgcolor="#F0F8FF">
+<body>
 
-    <center>
-        <table width="85%" border="1" cellpadding="20" cellspacing="0" bgcolor="white">
-            <tr>
-                <td>
+    <div class="container">
 
-                    <center>
-                        <h1>🌟 ABOUT ME 🌟</h1>
-                        <hr width="60%">
-                        <h2>Welcome to My Personal Page</h2>
-                        <p><b>✨ A Little Introduction About Myself ✨</b></p>
-                    </center>
+        <div class="top-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
 
-                    <hr>
+        <header>
+            <h1>01. MY FIRST HTML WEBPAGE</h1>
+            <p>My First Step into the World of Web Development</p>
+        </header>
 
-                    <h2>👋 Introduction</h2>
+        <main>
 
-                    <p>
-                        Hello everyone! My name is <b>Aadesh Roda</b>.
-                        I am a student who enjoys learning new things,
-                        exploring new ideas, and continuously improving
-                        my knowledge and skills.
-                    </p>
+            <section>
+                <h2>🎯 Objective</h2>
+                <p class="objective">
+                    Create a simple HTML webpage from scratch to practice
+                    <strong>basic HTML structure, headings, paragraphs,
+                    text formatting, superscript, and subscript tags.</strong>
+                </p>
+            </section>
 
-                    <p>
-                        I believe that every day brings a new opportunity
-                        to learn something meaningful and become a better
-                        version of ourselves. I always try to stay positive,
-                        work hard, and move forward with confidence.
-                    </p>
+            <section>
+                <h2>👨‍🎓 Introduction About Me</h2>
+                <p>Hello! Welcome to my first HTML webpage. Here is a little
+                introduction about me.</p>
 
-                    <hr>
+                <div class="profile">
+                    <div><strong>Name:</strong> Aadesh Roda</div>
+                    <div><strong>Course:</strong>Bca</div>
+                    <div><strong>University:</strong> Chitkara University</div>
+                    <div><strong>Favourite Subject:</strong> Computer Science</div>
+                    <div><strong>Hobby:</strong> Learning New Technologies</div>
+                    <div><strong>Career Goal:</strong> Software Engineer</div>
+                </div>
 
-                    <h2>🎯 My Hobbies and Interests</h2>
+                <p class="note">
+                    💡 Replace the sample details above with your own
+                    personal information.
+                </p>
+            </section>
 
-                    <ul>
-                        <li>🎵 Listening to my favourite music.</li>
-                        <li>💻 Exploring new technologies.</li>
-                        <li>📚 Learning new skills and gaining knowledge.</li>
-                        <li>💡 Discovering creative ideas.</li>
-                        <li>🌱 Improving myself every day.</li>
-                    </ul>
+            <section>
+                <h2>📚 Step 1: Practice Heading Tags</h2>
+                <p>HTML provides six levels of headings, from the largest
+                heading to the smallest.</p>
 
-                    <hr>
+                <h1>Heading 1 – Main Heading</h1>
+                <h2>Heading 2 – Section Heading</h2>
+                <h3>Heading 3 – Subsection Heading</h3>
+                <h4>Heading 4 – Smaller Heading</h4>
+                <h5>Heading 5 – Small Heading</h5>
+                <h6>Heading 6 – Smallest Heading</h6>
 
-                    <h2>💖 My Personality and Beliefs</h2>
+                <hr>
 
-                    <p>
-                        I believe that <b>hard work, dedication, patience,
-                        and consistency</b> are the keys to success.
-                        I always try to learn from my mistakes, face
-                        challenges with courage, and turn my dreams
-                        into reality.
-                    </p>
+                <h3>Paragraph and Line Break</h3>
+                <p>HTML stands for HyperText Markup Language.</p>
+                <p>It is used to create webpages.<br>
+                It helps organise content on the internet.</p>
 
-                    <p>
-                        For me, success is not just about achieving goals.
-                        It is also about being a good human being, respecting
-                        others, helping people, and spreading happiness
-                        wherever I go.
-                    </p>
+                <hr>
 
-                    <blockquote>
-                        <h3>
-                            "Believe in yourself, work hard, stay humble,
-                            and never stop learning."
-                        </h3>
-                    </blockquote>
+                <h3>Horizontal Rule</h3>
+                <p>The horizontal line above is created using the
+                <strong>&lt;hr&gt;</strong> tag.</p>
+            </section>
 
-                    <hr>
+            <section>
+                <h2>✨ Step 2: Text Formatting Tags</h2>
+                <p>
+                    <b>Bold text using the b tag.</b><br>
+                    <strong>Important text using the strong tag.</strong><br>
+                    <i>Italic text using the i tag.</i><br>
+                    <em>Emphasised text using the em tag.</em><br>
+                    <u>Underlined text using the u tag.</u><br>
+                    <mark>Highlighted text using the mark tag.</mark><br>
+                    <small>Small text using the small tag.</small><br>
+                    <del>Deleted text using the del tag.</del><br>
+                    <ins>Inserted text using the ins tag.</ins>
+                </p>
 
-                    <h2>🚀 My Goals</h2>
+                <hr>
 
-                    <p>
-                        My goal is to gain knowledge, develop valuable
-                        technical skills, and build a successful future.
-                        I want to keep learning, accept new challenges,
-                        and make my family proud through my hard work
-                        and achievements.
-                    </p>
+                <p>
+                    HTML is <span class="tag">Easy</span>
+                    <span class="tag">Creative</span>
+                    <span class="tag">Powerful</span>
+                    and an essential skill for web development.
+                </p>
+            </section>
 
-                    <ol>
-                        <li>Learn something new every day.</li>
-                        <li>Improve my technical and communication skills.</li>
-                        <li>Stay focused on my dreams.</li>
-                        <li>Become a successful and responsible person.</li>
-                    </ol>
+            <section>
+                <h2>📐 Step 3: Superscript Practical</h2>
+                <p>Superscript displays characters slightly above the normal line.</p>
 
-                    <hr>
+                <div class="formula">
+                    a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>
+                </div>
 
-                    <h2>📖 Educational Learning</h2>
+                <div class="formula">
+                    (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup>
+                </div>
 
-                    <p>
-                        HTML allows us to format text and display
-                        mathematical equations and chemical formulas.
-                        Here are a few examples:
-                    </p>
+                <p style="margin-top: 12px;">
+                    Example: Mathematical formulas use the
+                    <strong>&lt;sup&gt;</strong> tag.
+                </p>
+            </section>
 
-                    <center>
-                        <table border="1" cellpadding="12" cellspacing="0" width="80%">
-                            <tr bgcolor="#D6EAF8">
-                                <th>Topic</th>
-                                <th>Example</th>
-                            </tr>
+            <section>
+                <h2>🧪 Step 4: Subscript Practical</h2>
+                <p>Subscript displays characters slightly below the normal line.</p>
 
-                            <tr>
-                                <td><b>Mathematical Equation</b></td>
-                                <td>a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup></td>
-                            </tr>
+                <div class="formula">
+                    Water: H<sub>2</sub>O
+                </div>
 
-                            <tr>
-                                <td><b>Water Formula</b></td>
-                                <td>H<sub>2</sub>O</td>
-                            </tr>
+                <div class="formula">
+                    Carbon Dioxide: CO<sub>2</sub>
+                </div>
 
-                            <tr>
-                                <td><b>Carbon Dioxide</b></td>
-                                <td>CO<sub>2</sub></td>
-                            </tr>
-                        </table>
-                    </center>
+                <div class="formula">
+                    Glucose: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>
+                </div>
 
-                    <hr>
+                <p style="margin-top: 12px;">
+                    Chemical formulas use the
+                    <strong>&lt;sub&gt;</strong> tag.
+                </p>
+            </section>
 
-                    <h2>🌈 My Favourite Quote</h2>
+            <section>
+                <h2>🚀 Step 5: Superscript + Subscript</h2>
+                <p>Both tags can be combined to display mathematical expressions.</p>
 
-                    <center>
-                        <h3>
-                            <i>
-                                "Dream big, stay positive,
-                                work hard, and make it happen!"
-                            </i>
-                        </h3>
-                    </center>
+                <div class="formula">
+                    x<sub>1</sub><sup>2</sup> + x<sub>2</sub><sup>2</sup>
+                </div>
 
-                    <hr>
+                <div class="formula">
+                    CO<sub>2</sub><sup>2−</sup>
+                </div>
+            </section>
 
-                    <h2>🙏 Thank You!</h2>
+            <section>
+                <h2>💻 What I Learned</h2>
+                <p>Through this practical, I learned how to:</p>
 
-                    <p>
-                        Thank you for visiting my personal webpage
-                        and taking the time to know a little about me.
-                        I believe that the journey of learning never
-                        ends, and I look forward to growing, achieving
-                        my goals, and creating a bright future.
-                    </p>
+                <p>
+                    <span class="tag">Create HTML Structure</span>
+                    <span class="tag">Use Headings</span>
+                    <span class="tag">Write Paragraphs</span>
+                    <span class="tag">Format Text</span>
+                    <span class="tag">Use Superscript</span>
+                    <span class="tag">Use Subscript</span>
+                </p>
 
-                    <center>
-                        <h3>With Best Wishes,</h3>
-                        <h2><u>Aadesh Roda</u></h2>
-                        <p><b>✨ Keep Learning | Keep Growing | Keep Smiling ✨</b></p>
-                    </center>
+                <p class="note">
+                    🌟 Every expert web developer started with a first webpage.
+                    This is the beginning of my web development journey!
+                </p>
+            </section>
 
-                    <hr>
+        </main>
 
-                    <center>
-                        <small>
-                            © 2026 Aadesh Roda | My Personal Webpage
-                        </small>
-                    </center>
+        <footer>
+            <h3 style="color: white;">MY FIRST HTML WEBPAGE</h3>
+            <p>Designed with HTML & CSS | Learning Today, Building Tomorrow</p>
+        </footer>
 
-                </td>
-            </tr>
-        </table>
-    </center>
+    </div>
 
 </body>
 </html>
