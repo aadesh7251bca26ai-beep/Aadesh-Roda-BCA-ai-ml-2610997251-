@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University Student Record Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        .container {
+            width: 90%;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            background-color: #1e3765;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 5px solid #4b9bb5;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #1e3765;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background-color: #1e3765;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #4b9bb5;
+        }
+
+        .info {
+            background-color: #e3edf7;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .container {
+                width: 95%;
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>University Student Record Management System</h1>
+
+        <h2>Student Records</h2>
+
+        <p>
+            Click the button below to display
+            all student records and perform array operations.
+        </p>
+
+        <div class="info">
+            <h2>Student Record Operations</h2>
+
+            <button onclick="displayRecords()">
+                Display Student Records
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+
+        // 1. Array of Objects (Five Students)
+
+        let students = [
+            {
+                id: 1,
+                name: "Rahul",
+                marks: 85,
+                attendance: 90
+            },
+            {
+                id: 2,
+                name: "Aman",
+                marks: 55,
+                attendance: 80
+            },
+            {
+                id: 3,
+                name: "Priya",
+                marks: 75,
+                attendance: 95
+            },
+            {
+                id: 4,
+                name: "Neha",
+                marks: 65,
+                attendance: 85
+            },
+            {
+                id: 5,
+                name: "Karan",
+                marks: 45,
+                attendance: 70
+            }
+        ];
+
+        function displayRecords() {
+
+            // 2. find() Method
+
+            let student = students.find(s => s.id === 3);
+
+            console.log("Student with ID 3:");
+            console.log(student);
+
+            // 3. map() Method
+
+            let studentNames = students.map(s => s.name);
+
+            console.log("All Student Names:");
+            console.log(studentNames);
+
+            // 4. filter() Method
+
+            let passedStudents = students.filter(s => s.marks >= 60);
+
+            console.log("Students Scoring 60 or More:");
+            console.log(passedStudents);
+
+            // 5. forEach() Method
+
+            console.log("Name and Marks of Each Student:");
+
+            students.forEach(s => {
+                console.log(s.name + " - " + s.marks);
+            });
+
+            // 6. reduce() Method - Total Marks
+
+            let totalMarks = students.reduce(
+                (total, s) => total + s.marks, 0
+            );
+
+            console.log("Total Marks:");
+            console.log(totalMarks);
+
+            // 7. reduce() Method - Average Marks
+
+            let averageMarks = students.reduce(
+                (total, s) => total + s.marks, 0
+            ) / students.length;
+
+            console.log("Average Marks:");
+            console.log(averageMarks);
+
+            // 8. Display All Results
+
+            console.log("All Student Records:");
+            console.log(students);
+
+        }
+
+    </script>
+
+</body>
+</html>

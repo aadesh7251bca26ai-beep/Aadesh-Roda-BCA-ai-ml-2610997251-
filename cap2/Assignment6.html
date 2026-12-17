@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Store Billing System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+        }
+
+        .container {
+            width: 80%;
+            margin: 60px auto;
+            background-color: white;
+            padding: 40px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            background-color: #1e3765;
+            color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-bottom: 5px solid #4b9bb5;
+        }
+
+        p {
+            font-size: 18px;
+            margin: 20px;
+            color: #444;
+        }
+
+        button {
+            background-color: #1e3765;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #4b9bb5;
+        }
+
+        .info {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #e3edf7;
+            border-radius: 8px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .container {
+                width: 95%;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Shopping Store Billing System</h1>
+
+        <p>Welcome to Our Shopping Store!</p>
+
+        <div class="info">
+            <h2>Customer Billing</h2>
+
+            <p>
+                Enter your details and calculate
+                your final shopping bill.
+            </p>
+
+            <button onclick="calculateBill()">
+                Generate Bill
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+
+        function calculateBill() {
+
+            // 1. Variables and Data Types
+
+            let customerName = prompt("Enter Customer Name:");
+
+            if (customerName === null || customerName.trim() === "") {
+                alert("Please enter a valid customer name.");
+                return;
+            }
+
+            let purchaseAmount = Number(prompt("Enter Purchase Amount:"));
+
+            if (!Number.isFinite(purchaseAmount) || purchaseAmount < 0) {
+                alert("Please enter a valid purchase amount.");
+                return;
+            }
+
+            let membershipStatus = confirm("Are you a Premium Member?");
+
+            let discountAmount = 0;
+            let finalPayableAmount = 0;
+
+            // 2. JavaScript Data Types
+
+            let numberType = 100;
+            let stringType = "Shopping Store";
+            let booleanType = true;
+            let nullType = null;
+            let undefinedType;
+            let objectType = { name: "Customer", city: "Punjab" };
+            let arrayType = ["Clothes", "Shoes", "Bags"];
+
+            // 3. Comparison Operator
+
+            let eligiblePurchase = purchaseAmount >= 2000;
+
+            // 4. Logical Operator
+
+            let premiumEligible = membershipStatus && eligiblePurchase;
+
+            // 5. Ternary Operator
+
+            let discountRate = eligiblePurchase
+                ? (membershipStatus ? 0.20 : 0.10)
+                : 0;
+
+            // 6. Arithmetic Operators
+
+            discountAmount = purchaseAmount * discountRate;
+
+            // 7. Assignment Operators
+
+            finalPayableAmount = purchaseAmount;
+            finalPayableAmount -= discountAmount;
+
+            // 8. Billing Summary
+
+            let membership = membershipStatus ? "Premium Member" : "Regular Member";
+
+            alert(
+                "SHOPPING STORE BILL\n\n" +
+                "Customer Name: " + customerName + "\n" +
+                "Purchase Amount: Rs. " + purchaseAmount + "\n" +
+                "Membership: " + membership + "\n" +
+                "Discount: Rs. " + discountAmount + "\n" +
+                "Final Payable Amount: Rs. " + finalPayableAmount
+            );
+
+        }
+
+    </script>
+
+</body>
+</html>
